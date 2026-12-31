@@ -70,7 +70,7 @@
   const htmlEl = document.documentElement;
   const langBtn = document.getElementById('langToggle');
   const themeBtn = document.getElementById('themeToggle');
-  const copyZaloBtn = document.getElementById('copyZaloBtn');
+  const copyEmailBtn = document.getElementById('copyEmailBtn');
   const qrModal = document.getElementById('qrModal');
   const qrCloseBtn = document.getElementById('qrCloseBtn');
   const openQrModalBtn = document.getElementById('openQrModalBtn');
@@ -104,12 +104,12 @@
     applyLang(currentLang === 'vi' ? 'en' : 'vi');
   });
 
-  if (copyZaloBtn) {
-    copyZaloBtn.addEventListener('click', function () {
+  if (copyEmailBtn) {
+    copyEmailBtn.addEventListener('click', function () {
       if (navigator.clipboard) {
-        navigator.clipboard.writeText('0338152548').then(function () {
-          copyZaloBtn.textContent = currentLang === 'vi' ? 'Đã copy! ✓' : 'Copied! ✓';
-          setTimeout(function () { copyZaloBtn.textContent = '0338152548 ❐'; }, 1600);
+        navigator.clipboard.writeText('hnn.inf.77@gmail.com').then(function () {
+          copyEmailBtn.textContent = currentLang === 'vi' ? 'Đã copy! ✓' : 'Copied! ✓';
+          setTimeout(function () { copyEmailBtn.textContent = 'hnn.inf.77@gmail.com ❐'; }, 1600);
         });
       }
     });
