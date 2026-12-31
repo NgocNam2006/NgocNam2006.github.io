@@ -3,6 +3,7 @@
 
   const I18N = {
     vi: {
+      brand_title: 'Giới Thiệu Về Tôi & Dự Án',
       nav_about: 'Về tôi',
       nav_projects: 'Dự án',
       nav_donate: 'Donate',
@@ -26,6 +27,7 @@
       donate_dl: 'Tải ảnh QR'
     },
     en: {
+      brand_title: 'About Me & Projects',
       nav_about: 'About Me',
       nav_projects: 'Projects',
       nav_donate: 'Donate',
@@ -79,6 +81,7 @@
       const k = el.getAttribute('data-i18n');
       if (dict[k]) el.textContent = dict[k];
     });
+    if (dict.brand_title) document.title = dict.brand_title;
   }
 
   themeBtn.addEventListener('click', function () {
