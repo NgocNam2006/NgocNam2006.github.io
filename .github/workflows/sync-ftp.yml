@@ -1,0 +1,80 @@
+name: Sync Site to hongocnam.id.vn (FTPS)
+
+on:
+  push:
+    branches: ["main"]
+  workflow_dispatch:
+
+concurrency:
+  group: "ftp-sync-hongocnam"
+  cancel-in-progress: true
+
+jobs:
+  sync-ftp:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Sync Web Files to DirectAdmin /public_html via FTPS
+        env:
+          FTP_HOST: ${{ secrets.FTP_HOST }}
+          FTP_USER: ${{ secrets.FTP_USER }}
+          FTP_PASS: ${{ secrets.FTP_PASS }}
+        run: |
+          python3 - <<'PY'
+          import ftplib, os, ssl
+
+          host = os.environ["FTP_HOST"]
+          user = os.environ["FTP_USER"]
+          pw = os.environ["FTP_PASS"]
+          skip_top = {".git", ".github", ".nojekyll", "README.md"}
+
+          ctx = ssl.create_default_context()
+          ctx.check_hostname = False
+          ctx.verify_mode = ssl.CERT_NONE
+
+          ftp = ftplib.FTP_TLS(context=ctx, timeout=20)
+          ftp.connect(host, 21)
+          ftp.login(user, pw)
+          ftp.prot_p()
+          ftp.set_pasv(True)
+          ftp.cwd("/public_html")
+
+          def ensure_dir(rel_dir):
+              ftp.cwd("/public_html")
+              for part in rel_dir.split("/"):
+                  if not part:
+                      continue
+                  try:
+                      ftp.cwd(part)
+                  except Exception:
+                      ftp.mkd(part)
+                      ftp.cwd(part)
+
+          uploaded = 0
+          for root, dirs, files in os.walk("."):
+              rel_root = os.path.relpath(root, ".")
+              if rel_root == ".":
+                  dirs[:] = [d for d in dirs if d not in skip_top]
+                  remote_dir = ""
+              else:
+                  top = rel_root.split(os.sep)[0]
+                  if top in skip_top:
+                      dirs[:] = []
+                      continue
+                  remote_dir = rel_root.replace(os.sep, "/")
+
+              for fn in sorted(files):
+                  if rel_root == "." and fn in skip_top:
+                      continue
+                  local_path = os.path.join(root, fn)
+                  ensure_dir(remote_dir)
+                  with open(local_path, "rb") as f:
+                      ftp.storbinary("STOR " + fn, f)
+                  print(f"[FTP] Synced /public_html/{(remote_dir + '/' if remote_dir else '')}{fn}")
+                  uploaded += 1
+
+          ftp.quit()
+          print(f"[OK] Synced {uploaded} file(s) to hongocnam.id.vn (existing PHP backend preserved)")
+          PY
