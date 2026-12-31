@@ -319,6 +319,13 @@ html[data-theme="light"] .topbar {
   font-variant-numeric: tabular-nums;
 }
 
+.loc-note {
+  display: block;
+  font-size: 0.78rem;
+  font-weight: 500;
+  color: var(--muted);
+}
+
 .copy-inline {
   background: none;
   border: none;
