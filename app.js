@@ -133,7 +133,7 @@
       let totalStars = 0;
       repos.forEach(function (repo) {
         totalStars += (repo.stargazers_count || 0);
-        const metaEl = document.getElementById('meta-' + repo.name);
+        const metaEl = document.getElementById('meta-' + repo.name) || document.getElementById('meta-' + repo.name.toLowerCase());
         if (metaEl) {
           metaEl.textContent = '★ ' + (repo.stargazers_count || 0);
         }
