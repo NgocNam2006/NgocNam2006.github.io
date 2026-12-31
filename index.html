@@ -3,173 +3,211 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Ngọc Nam (NgocNam2006) — Android Modder &amp; Indie Developer</title>
-  <meta name="description" content="Trang chủ các dự án mã nguồn mở của Ngọc Nam (NgocNam2006): Antigravity Mod for Android, MonitorBox Lite và Việt Hóa Theme HyperOS." />
-  <meta name="theme-color" content="#070B14" />
+  <title>Hồ Ngọc Nam (Tsuka) — About Me</title>
+  <meta name="description" content="Trang giới thiệu cá nhân của Hồ Ngọc Nam (Tsuka) — Gia Lai, Việt Nam. Tác giả Antigravity Mod, MonitorBox Lite và Việt Hóa Theme HyperOS." />
+  <meta name="theme-color" content="#0E0D11" />
   <link rel="icon" type="image/png" href="https://avatars.githubusercontent.com/u/207525753?v=4" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="styles.css?v=2" />
 </head>
 <body>
-  <header class="site-header" id="siteHeader">
-    <div class="container nav-inner">
+  <div class="bg-orb bg-orb-1" aria-hidden="true"></div>
+  <div class="bg-orb bg-orb-2" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <div class="wrap topbar-inner">
       <a href="#top" class="brand">
-        <img src="https://avatars.githubusercontent.com/u/207525753?v=4" alt="NgocNam2006" class="brand-avatar" width="32" height="32" />
-        <span class="brand-name">NgocNam2006</span>
+        <span class="brand-dot"></span>
+        <span class="brand-text">Tsuka</span>
       </a>
-
-      <nav class="nav-links" aria-label="Primary">
-        <a href="#projects" data-i18n="nav_projects">Dự án nổi bật</a>
-        <a href="#about" data-i18n="nav_about">Giới thiệu</a>
+      <nav class="top-nav" aria-label="Primary">
+        <a href="#about" data-i18n="nav_about">Về tôi</a>
+        <a href="#projects" data-i18n="nav_projects">Dự án</a>
+        <a href="#donate" data-i18n="nav_donate">Donate</a>
       </nav>
-
-      <div class="nav-controls">
-        <button type="button" class="icon-pill" id="langToggle" aria-label="Switch language">EN</button>
-        <button type="button" class="icon-pill" id="themeToggle" aria-label="Toggle theme">☀</button>
-        <a href="https://github.com/NgocNam2006" target="_blank" rel="noopener" class="nav-gh">GitHub</a>
+      <div class="top-controls">
+        <button type="button" class="pill-btn" id="langToggle" aria-label="Switch language">EN</button>
+        <button type="button" class="pill-btn" id="themeToggle" aria-label="Toggle theme">☀</button>
       </div>
     </div>
   </header>
 
-  <main id="top">
-    <section class="hero">
-      <div class="hero-glow" aria-hidden="true"></div>
-      <div class="container hero-inner">
-        <img src="https://avatars.githubusercontent.com/u/207525753?v=4" alt="Ngọc Nam" class="hero-avatar" width="88" height="88" />
-
-        <div class="status-pill">
-          <span class="pulse-dot"></span>
-          <span data-i18n="hero_pill">Android Modder &amp; Indie Developer</span>
+  <main class="wrap bento-page" id="top">
+    <!-- ROW 1: ABOUT ME HERO + PERSONAL DETAILS -->
+    <section class="bento-row-hero" id="about">
+      <article class="bento-card profile-card">
+        <div class="profile-head">
+          <img src="https://avatars.githubusercontent.com/u/207525753?v=4" alt="Hồ Ngọc Nam (Tsuka)" class="avatar" width="84" height="84" />
+          <div>
+            <div class="nick-badge">@Tsuka • NgocNam2006</div>
+            <h1 class="profile-name">Hồ Ngọc Nam</h1>
+            <p class="profile-role" data-i18n="profile_role">Android Modder • Việt hóa HyperOS • Indie Dev</p>
+          </div>
         </div>
 
-        <h1 class="hero-title" data-i18n="hero_title">
-          Xin chào, tôi là Ngọc Nam.
-        </h1>
-
-        <p class="hero-sub" data-i18n="hero_sub">
-          Xây dựng công cụ lập trình AI chạy native trên Android, tùy biến Việt hóa HyperOS và biến điện thoại thành màn hình phụ thông minh cho PC.
+        <p class="profile-bio" data-i18n="profile_bio">
+          Xin chào! Mình là Ngọc Nam (Tsuka), sinh sống tại Gia Lai. Mình thích mày mò hệ thống Android, tùy biến giao diện HyperOS và xây dựng các công cụ tiện ích mã nguồn mở chạy mượt trực tiếp trên điện thoại.
         </p>
 
-        <div class="hero-actions">
-          <a href="#projects" class="btn-primary" data-i18n="cta_explore">Khám phá 3 dự án chính</a>
-          <a href="https://github.com/NgocNam2006" target="_blank" rel="noopener" class="btn-secondary" data-i18n="cta_github">Hồ sơ GitHub</a>
+        <div class="social-grid" aria-label="Social links">
+          <a href="https://www.facebook.com/share/1AGEfvUQV4/" target="_blank" rel="noopener" class="social-pill social-fb">
+            <span class="s-label">Facebook</span>
+            <span class="s-sub">Hồ Ngọc Nam</span>
+          </a>
+          <a href="https://zalo.me/0338152548" target="_blank" rel="noopener" class="social-pill social-zalo">
+            <span class="s-label">Zalo</span>
+            <span class="s-sub">0338152548</span>
+          </a>
+          <a href="https://t.me/ngocnamm_2006" target="_blank" rel="noopener" class="social-pill social-tg">
+            <span class="s-label">Telegram</span>
+            <span class="s-sub">@ngocnamm_2006</span>
+          </a>
+          <a href="https://www.tiktok.com/@NgocNamm" target="_blank" rel="noopener" class="social-pill social-tt">
+            <span class="s-label">TikTok</span>
+            <span class="s-sub">@NgocNamm</span>
+          </a>
+          <a href="https://github.com/NgocNam2006" target="_blank" rel="noopener" class="social-pill social-gh">
+            <span class="s-label">GitHub</span>
+            <span class="s-sub">@NgocNam2006</span>
+          </a>
         </div>
-      </div>
+      </article>
+
+      <aside class="bento-card info-card">
+        <div class="card-kicker" data-i18n="info_kicker">Thông tin cá nhân</div>
+        <dl class="info-list">
+          <div class="info-item">
+            <dt data-i18n="lbl_name">Họ và tên</dt>
+            <dd>Hồ Ngọc Nam (Tsuka)</dd>
+          </div>
+          <div class="info-item">
+            <dt data-i18n="lbl_dob">Sinh nhật</dt>
+            <dd>26/11/2006</dd>
+          </div>
+          <div class="info-item">
+            <dt data-i18n="lbl_loc">Sống tại</dt>
+            <dd>Gia Lai, Việt Nam 🇻🇳</dd>
+          </div>
+          <div class="info-item">
+            <dt>Zalo</dt>
+            <dd>
+              <button type="button" class="copy-inline" id="copyZaloBtn" title="Copy Zalo">0338152548 ❐</button>
+            </dd>
+          </div>
+          <div class="info-item">
+            <dt>GitHub</dt>
+            <dd id="ghSummary">3+ dự án mở</dd>
+          </div>
+        </dl>
+      </aside>
     </section>
 
-    <section class="section" id="projects">
-      <div class="container">
-        <div class="section-head">
-          <h2 class="section-title" data-i18n="proj_title">Dự án nổi bật</h2>
-          <p class="section-desc" data-i18n="proj_desc">
-            Tất cả dự án đều là mã nguồn mở, cập nhật liên tục qua GitHub Releases và đồng bộ trạng thái trực tiếp từ GitHub API.
+    <!-- ROW 2: PROJECTS -->
+    <section class="section-block" id="projects">
+      <div class="block-head">
+        <h2 data-i18n="proj_heading">Dự án đang phát triển</h2>
+        <p data-i18n="proj_sub">3 dự án chính — tất cả đều có trang giới thiệu riêng và cập nhật liên tục trên GitHub.</p>
+      </div>
+
+      <div class="projects-grid">
+        <!-- 1. Antigravity Mod -->
+        <article class="bento-card proj-card">
+          <div class="proj-head">
+            <span class="proj-tag">Android ARM64 • AI IDE</span>
+            <span class="proj-stat" id="meta-agy_mod">Open Source</span>
+          </div>
+          <h3>Antigravity Mod</h3>
+          <p data-i18n="p_agy_desc">
+            Môi trường lập trình AI tự trị chạy native trên Android không cần PRoot — Live Web Preview, Git Checkpoint, File Explorer, Dev Server Hub, UI Studio &amp; OTA trong app.
           </p>
-        </div>
+          <div class="proj-actions">
+            <a href="https://ngocnam2006.github.io/agy_mod/" target="_blank" rel="noopener" class="btn-accent" data-i18n="btn_site">Trang giới thiệu</a>
+            <a href="https://github.com/NgocNam2006/agy_mod" target="_blank" rel="noopener" class="btn-outline">GitHub</a>
+          </div>
+        </article>
 
-        <div class="projects-grid">
-          <!-- 1. Antigravity Mod -->
-          <article class="project-card is-featured" data-repo="agy_mod">
-            <div class="project-top">
-              <span class="project-tag">Android ARM64 • AI IDE</span>
-              <span class="repo-meta" id="meta-agy_mod">Loading...</span>
-            </div>
-            <h3>Antigravity Mod for Android</h3>
-            <p data-i18n="p_agy_desc">
-              Môi trường lập trình AI tự trị chạy native trên Android không cần PRoot — tích hợp Live Web Preview, Git Checkpoint, File Explorer, Dev Server Hub, UI Studio và cập nhật OTA trong app.
-            </p>
-            <div class="project-actions">
-              <a href="https://ngocnam2006.github.io/agy_mod/" class="btn-primary btn-sm" data-i18n="btn_landing">Trang giới thiệu</a>
-              <a href="https://github.com/NgocNam2006/agy_mod/releases/latest" target="_blank" rel="noopener" class="btn-secondary btn-sm" id="rel-agy_mod" data-i18n="btn_release">Tải bản mới nhất</a>
-              <a href="https://github.com/NgocNam2006/agy_mod" target="_blank" rel="noopener" class="btn-ghost btn-sm">GitHub →</a>
-            </div>
-          </article>
+        <!-- 2. MonitorBox Lite -->
+        <article class="bento-card proj-card">
+          <div class="proj-head">
+            <span class="proj-tag">Kotlin • PC / Android</span>
+            <span class="proj-stat" id="meta-monitorbox-lite">Kotlin</span>
+          </div>
+          <h3>MonitorBox Lite</h3>
+          <p data-i18n="p_mon_desc">
+            Biến màn hình điện thoại thành màn hình phụ &amp; bảng điều khiển cho Laptop/PC Windows qua Tailscale — theo dõi hiệu năng máy, điều khiển media và thời tiết.
+          </p>
+          <div class="proj-actions">
+            <a href="https://ngocnam2006.github.io/monitorbox-lite" target="_blank" rel="noopener" class="btn-accent" data-i18n="btn_site">Trang giới thiệu</a>
+            <a href="https://github.com/NgocNam2006/monitorbox-lite" target="_blank" rel="noopener" class="btn-outline">GitHub</a>
+          </div>
+        </article>
 
-          <!-- 2. MonitorBox Lite -->
-          <article class="project-card" data-repo="monitorbox-lite">
-            <div class="project-top">
-              <span class="project-tag">Kotlin • Windows / Android</span>
-              <span class="repo-meta" id="meta-monitorbox-lite">Kotlin</span>
-            </div>
-            <h3>MonitorBox Lite</h3>
-            <p data-i18n="p_mon_desc">
-              Biến màn hình điện thoại Android thành màn hình phụ siêu nhẹ cho Laptop / PC Windows qua Tailscale — theo dõi thông số hệ thống, điều khiển media hợp nhất, thời tiết và control deck.
-            </p>
-            <div class="project-actions">
-              <a href="https://github.com/NgocNam2006/monitorbox-lite" target="_blank" rel="noopener" class="btn-primary btn-sm" data-i18n="btn_view_repo">Xem dự án</a>
-              <a href="https://github.com/NgocNam2006/monitorbox-lite/releases" target="_blank" rel="noopener" class="btn-secondary btn-sm" id="rel-monitorbox-lite">Releases</a>
-            </div>
-          </article>
-
-          <!-- 3. Theme VH HyperOS -->
-          <article class="project-card" data-repo="theme_vh">
-            <div class="project-top">
-              <span class="project-tag">HyperOS • Localization</span>
-              <span class="repo-meta" id="meta-theme_vh">HyperOS</span>
-            </div>
-            <h3 data-i18n="p_theme_title">Việt Hóa Theme HyperOS</h3>
-            <p data-i18n="p_theme_desc">
-              Thư viện Theme Việt hóa chính thức và kênh phát hành cập nhật OTA cho hệ điều hành Xiaomi HyperOS — giữ nguyên thẩm mỹ gốc với ngôn ngữ tiếng Việt tự nhiên, gọn gàng.
-            </p>
-            <div class="project-actions">
-              <a href="https://github.com/NgocNam2006/theme_vh" target="_blank" rel="noopener" class="btn-primary btn-sm" data-i18n="btn_view_repo">Xem dự án</a>
-              <a href="https://github.com/NgocNam2006/theme_vh/releases" target="_blank" rel="noopener" class="btn-secondary btn-sm" id="rel-theme_vh">Releases</a>
-            </div>
-          </article>
-        </div>
+        <!-- 3. Việt hóa Theme HyperOS -->
+        <article class="bento-card proj-card">
+          <div class="proj-head">
+            <span class="proj-tag">HyperOS • Theme VI</span>
+            <span class="proj-stat" id="meta-theme_vh">HyperOS</span>
+          </div>
+          <h3 data-i18n="p_theme_title">Việt Hóa Theme HyperOS</h3>
+          <p data-i18n="p_theme_desc">
+            Thư viện Theme Việt hóa chính thức và kênh phát hành OTA cho Xiaomi HyperOS — giữ nguyên thiết kế gốc với font chữ và ngôn ngữ tiếng Việt tinh gọn.
+          </p>
+          <div class="proj-actions">
+            <a href="https://hongocnam.id.vn" target="_blank" rel="noopener" class="btn-accent" data-i18n="btn_site">Trang giới thiệu</a>
+            <a href="https://github.com/NgocNam2006/theme_vh" target="_blank" rel="noopener" class="btn-outline">GitHub</a>
+          </div>
+        </article>
       </div>
     </section>
 
-    <section class="section section-alt" id="about">
-      <div class="container">
-        <div class="about-grid">
-          <div class="about-col">
-            <h2 class="section-title" data-i18n="about_title">Tập trung vào trải nghiệm di động thực tế</h2>
-            <p class="section-desc" data-i18n="about_desc">
-              Các dự án được xây dựng xoay quanh nhu cầu thực tế trên thiết bị Android: tối ưu hiệu năng chạy native, giao diện gọn đẹp theo phong cách HyperOS, dễ sử dụng cho người mới và tự động hóa hoàn toàn quy trình build/phát hành bằng GitHub Actions.
-            </p>
+    <!-- ROW 3: DONATE MOMO -->
+    <section class="section-block" id="donate">
+      <div class="bento-card donate-card">
+        <div class="donate-info">
+          <div class="momo-badge">MoMo • VietQR • NAPAS 247</div>
+          <h2 data-i18n="donate_title">Ủng hộ mình một ly cà phê</h2>
+          <p data-i18n="donate_desc">
+            Nếu các bản mod, theme Việt hóa hoặc công cụ của mình giúp ích cho bạn, bạn có thể quét mã QR MoMo bên cạnh để tiếp thêm động lực cho các bản cập nhật tiếp theo. Cảm ơn bạn rất nhiều!
+          </p>
+          <div class="donate-recipient">
+            <span data-i18n="donate_to">Người nhận:</span>
+            <strong>HO NGOC NAM</strong>
           </div>
-          <div class="about-col">
-            <dl class="stat-list">
-              <div class="stat-row">
-                <dt>GitHub</dt>
-                <dd><a href="https://github.com/NgocNam2006" target="_blank" rel="noopener">@NgocNam2006</a></dd>
-              </div>
-              <div class="stat-row">
-                <dt data-i18n="stat_focus">Lĩnh vực chính</dt>
-                <dd data-i18n="stat_focus_val">Android Mod, HyperOS, AI Tooling</dd>
-              </div>
-              <div class="stat-row">
-                <dt data-i18n="stat_repos">Kho công khai</dt>
-                <dd id="statRepos">3+ repositories</dd>
-              </div>
-              <div class="stat-row">
-                <dt data-i18n="stat_stars">Tổng lượt sao</dt>
-                <dd id="statStars">—</dd>
-              </div>
-            </dl>
+          <div class="donate-actions">
+            <button type="button" class="btn-accent" id="openQrModalBtn" data-i18n="donate_zoom">Phóng to mã QR</button>
+            <a href="assets/momo_qr.jpg" download="MoMo_HoNgocNam_QR.jpg" class="btn-outline" data-i18n="donate_dl">Tải ảnh QR</a>
           </div>
         </div>
+
+        <button type="button" class="qr-frame" id="qrThumbBtn" aria-label="Phóng to mã QR MoMo">
+          <img src="assets/momo_qr.jpg" alt="Mã QR chuyển khoản MoMo - HO NGOC NAM" loading="lazy" />
+        </button>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="container footer-inner">
-      <div class="footer-brand">
-        <img src="https://avatars.githubusercontent.com/u/207525753?v=4" alt="NgocNam2006" width="22" height="22" />
-        <span>NgocNam2006</span>
-      </div>
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <span>© 2026 Hồ Ngọc Nam (Tsuka) • Gia Lai, Việt Nam 🇻🇳</span>
       <div class="footer-links">
-        <a href="https://ngocnam2006.github.io/agy_mod/">Antigravity Mod</a>
-        <a href="https://github.com/NgocNam2006/monitorbox-lite" target="_blank" rel="noopener">MonitorBox Lite</a>
-        <a href="https://github.com/NgocNam2006/theme_vh" target="_blank" rel="noopener">Theme HyperOS</a>
-        <a href="https://github.com/NgocNam2006" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://ngocnam2006.github.io/agy_mod/" target="_blank" rel="noopener">Antigravity Mod</a>
+        <a href="https://ngocnam2006.github.io/monitorbox-lite" target="_blank" rel="noopener">MonitorBox Lite</a>
+        <a href="https://hongocnam.id.vn" target="_blank" rel="noopener">Theme HyperOS</a>
       </div>
     </div>
   </footer>
 
-  <script src="app.js"></script>
+  <!-- QR Lightbox Modal -->
+  <div class="qr-modal" id="qrModal" hidden>
+    <div class="qr-modal-box">
+      <button type="button" class="qr-close" id="qrCloseBtn" aria-label="Close">✕</button>
+      <img src="assets/momo_qr.jpg" alt="Mã QR MoMo HO NGOC NAM" />
+      <p>MoMo / VietQR — <strong>HO NGOC NAM</strong></p>
+    </div>
+  </div>
+
+  <script src="app.js?v=2"></script>
 </body>
 </html>

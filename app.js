@@ -3,52 +3,50 @@
 
   const I18N = {
     vi: {
-      nav_projects: 'Dự án nổi bật',
-      nav_about: 'Giới thiệu',
-      hero_pill: 'Android Modder & Indie Developer',
-      hero_title: 'Xin chào, tôi là Ngọc Nam.',
-      hero_sub: 'Xây dựng công cụ lập trình AI chạy native trên Android, tùy biến Việt hóa HyperOS và biến điện thoại thành màn hình phụ thông minh cho PC.',
-      cta_explore: 'Khám phá 3 dự án chính',
-      cta_github: 'Hồ sơ GitHub',
-      proj_title: 'Dự án nổi bật',
-      proj_desc: 'Tất cả dự án đều là mã nguồn mở, cập nhật liên tục qua GitHub Releases và đồng bộ trạng thái trực tiếp từ GitHub API.',
-      p_agy_desc: 'Môi trường lập trình AI tự trị chạy native trên Android không cần PRoot — tích hợp Live Web Preview, Git Checkpoint, File Explorer, Dev Server Hub, UI Studio và cập nhật OTA trong app.',
-      p_mon_desc: 'Biến màn hình điện thoại Android thành màn hình phụ siêu nhẹ cho Laptop / PC Windows qua Tailscale — theo dõi thông số hệ thống, điều khiển media hợp nhất, thời tiết và control deck.',
+      nav_about: 'Về tôi',
+      nav_projects: 'Dự án',
+      nav_donate: 'Donate',
+      profile_role: 'Android Modder • Việt hóa HyperOS • Indie Dev',
+      profile_bio: 'Xin chào! Mình là Ngọc Nam (Tsuka), sinh sống tại Gia Lai. Mình thích mày mò hệ thống Android, tùy biến giao diện HyperOS và xây dựng các công cụ tiện ích mã nguồn mở chạy mượt trực tiếp trên điện thoại.',
+      info_kicker: 'Thông tin cá nhân',
+      lbl_name: 'Họ và tên',
+      lbl_dob: 'Sinh nhật',
+      lbl_loc: 'Sống tại',
+      proj_heading: 'Dự án đang phát triển',
+      proj_sub: '3 dự án chính — tất cả đều có trang giới thiệu riêng và cập nhật liên tục trên GitHub.',
+      p_agy_desc: 'Môi trường lập trình AI tự trị chạy native trên Android không cần PRoot — Live Web Preview, Git Checkpoint, File Explorer, Dev Server Hub, UI Studio & OTA trong app.',
+      p_mon_desc: 'Biến màn hình điện thoại thành màn hình phụ & bảng điều khiển cho Laptop/PC Windows qua Tailscale — theo dõi hiệu năng máy, điều khiển media và thời tiết.',
       p_theme_title: 'Việt Hóa Theme HyperOS',
-      p_theme_desc: 'Thư viện Theme Việt hóa chính thức và kênh phát hành cập nhật OTA cho hệ điều hành Xiaomi HyperOS — giữ nguyên thẩm mỹ gốc với ngôn ngữ tiếng Việt tự nhiên, gọn gàng.',
-      btn_landing: 'Trang giới thiệu',
-      btn_release: 'Tải bản mới nhất',
-      btn_view_repo: 'Xem dự án',
-      about_title: 'Tập trung vào trải nghiệm di động thực tế',
-      about_desc: 'Các dự án được xây dựng xoay quanh nhu cầu thực tế trên thiết bị Android: tối ưu hiệu năng chạy native, giao diện gọn đẹp theo phong cách HyperOS, dễ sử dụng cho người mới và tự động hóa hoàn toàn quy trình build/phát hành bằng GitHub Actions.',
-      stat_focus: 'Lĩnh vực chính',
-      stat_focus_val: 'Android Mod, HyperOS, AI Tooling',
-      stat_repos: 'Kho công khai',
-      stat_stars: 'Tổng lượt sao'
+      p_theme_desc: 'Thư viện Theme Việt hóa chính thức và kênh phát hành OTA cho Xiaomi HyperOS — giữ nguyên thiết kế gốc với font chữ và ngôn ngữ tiếng Việt tinh gọn.',
+      btn_site: 'Trang giới thiệu',
+      donate_title: 'Ủng hộ mình một ly cà phê',
+      donate_desc: 'Nếu các bản mod, theme Việt hóa hoặc công cụ của mình giúp ích cho bạn, bạn có thể quét mã QR MoMo bên cạnh để tiếp thêm động lực cho các bản cập nhật tiếp theo. Cảm ơn bạn rất nhiều!',
+      donate_to: 'Người nhận:',
+      donate_zoom: 'Phóng to mã QR',
+      donate_dl: 'Tải ảnh QR'
     },
     en: {
+      nav_about: 'About Me',
       nav_projects: 'Projects',
-      nav_about: 'About',
-      hero_pill: 'Android Modder & Indie Developer',
-      hero_title: "Hi, I'm Ngoc Nam.",
-      hero_sub: 'Building native Android AI coding environments, HyperOS Vietnamese theme localization, and lightweight Android secondary-display tools for PC.',
-      cta_explore: 'Explore 3 Featured Projects',
-      cta_github: 'GitHub Profile',
-      proj_title: 'Featured Projects',
-      proj_desc: 'Open-source Android & desktop utilities continuously delivered via GitHub Releases and synced live from the GitHub API.',
-      p_agy_desc: 'Autonomous AI coding environment running natively on Android ARM64 without PRoot — featuring Live Web Preview, Git Checkpoint, File Explorer, Dev Server Hub, UI Studio, and in-app OTA.',
-      p_mon_desc: 'Turn your Android phone into a lightweight secondary screen & control deck for Windows PC over Tailscale — system monitor, unified media controls, and weather.',
+      nav_donate: 'Donate',
+      profile_role: 'Android Modder • HyperOS Localization • Indie Dev',
+      profile_bio: "Hi! I'm Ho Ngoc Nam (Tsuka) from Gia Lai, Vietnam. I enjoy Android system modding, HyperOS theme localization, and building fast, open-source developer utilities directly on mobile.",
+      info_kicker: 'Personal Info',
+      lbl_name: 'Full name',
+      lbl_dob: 'Birthday',
+      lbl_loc: 'Location',
+      proj_heading: 'Featured Projects',
+      proj_sub: '3 main projects — each with its own dedicated landing page and live GitHub Releases.',
+      p_agy_desc: 'Autonomous AI coding environment running natively on Android ARM64 without PRoot — Live Web Preview, Git Checkpoint, File Explorer, Dev Server Hub, UI Studio & in-app OTA.',
+      p_mon_desc: 'Turn your Android phone into a lightweight secondary screen & control deck for Windows PC over Tailscale — live system monitor, media controller, and weather.',
       p_theme_title: 'HyperOS Theme Localization (VI)',
-      p_theme_desc: 'Official Vietnamese-localized theme library and OTA release channel for Xiaomi HyperOS — preserving original aesthetics with clean Vietnamese typography.',
-      btn_landing: 'Landing Page',
-      btn_release: 'Latest Release',
-      btn_view_repo: 'View Project',
-      about_title: 'Focused on practical mobile craftsmanship',
-      about_desc: 'Every project targets real-world Android workflows: bare-metal native performance, clean HyperOS-inspired UI, beginner-friendly design, and fully automated GitHub Actions CI/CD.',
-      stat_focus: 'Core Focus',
-      stat_focus_val: 'Android Mod, HyperOS, AI Tooling',
-      stat_repos: 'Public Repos',
-      stat_stars: 'Total Stars'
+      p_theme_desc: 'Official Vietnamese-localized theme library and OTA channel for Xiaomi HyperOS — preserving original aesthetics with crisp Vietnamese typography.',
+      btn_site: 'Landing Page',
+      donate_title: 'Buy me a coffee',
+      donate_desc: 'If my mods, localized HyperOS themes, or utilities have been helpful to you, feel free to scan the MoMo / VietQR code to support future updates. Thank you so much!',
+      donate_to: 'Recipient:',
+      donate_zoom: 'Enlarge QR',
+      donate_dl: 'Download QR'
     }
   };
 
@@ -56,9 +54,13 @@
   let currentTheme = localStorage.getItem('nn_theme') || 'dark';
 
   const htmlEl = document.documentElement;
-  const headerEl = document.getElementById('siteHeader');
   const langBtn = document.getElementById('langToggle');
   const themeBtn = document.getElementById('themeToggle');
+  const copyZaloBtn = document.getElementById('copyZaloBtn');
+  const qrModal = document.getElementById('qrModal');
+  const qrCloseBtn = document.getElementById('qrCloseBtn');
+  const openQrModalBtn = document.getElementById('openQrModalBtn');
+  const qrThumbBtn = document.getElementById('qrThumbBtn');
 
   function applyTheme(t) {
     currentTheme = t === 'light' ? 'light' : 'dark';
@@ -87,14 +89,35 @@
     applyLang(currentLang === 'vi' ? 'en' : 'vi');
   });
 
-  window.addEventListener('scroll', function () {
-    headerEl.classList.toggle('is-scrolled', window.scrollY > 12);
-  }, { passive: true });
+  if (copyZaloBtn) {
+    copyZaloBtn.addEventListener('click', function () {
+      if (navigator.clipboard) {
+        navigator.clipboard.writeText('0338152548').then(function () {
+          copyZaloBtn.textContent = currentLang === 'vi' ? 'Đã copy! ✓' : 'Copied! ✓';
+          setTimeout(function () { copyZaloBtn.textContent = '0338152548 ❐'; }, 1600);
+        });
+      }
+    });
+  }
+
+  function openModal() { if (qrModal) qrModal.hidden = false; }
+  function closeModal() { if (qrModal) qrModal.hidden = true; }
+  if (openQrModalBtn) openQrModalBtn.addEventListener('click', openModal);
+  if (qrThumbBtn) qrThumbBtn.addEventListener('click', openModal);
+  if (qrCloseBtn) qrCloseBtn.addEventListener('click', closeModal);
+  if (qrModal) {
+    qrModal.addEventListener('click', function (e) {
+      if (e.target === qrModal) closeModal();
+    });
+  }
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape') closeModal();
+  });
 
   applyTheme(currentTheme);
   applyLang(currentLang);
 
-  // Sync live stats & latest release tags from GitHub API (cache: no-store)
+  // Sync live GitHub repo stats (cache: no-store)
   fetch('https://api.github.com/users/' + USER + '/repos?per_page=30', {
     cache: 'no-store',
     headers: { Accept: 'application/vnd.github+json' }
@@ -107,20 +130,15 @@
         totalStars += (repo.stargazers_count || 0);
         const metaEl = document.getElementById('meta-' + repo.name);
         if (metaEl) {
-          const parts = [];
-          if (repo.language) parts.push(repo.language);
-          parts.push('★ ' + (repo.stargazers_count || 0));
-          metaEl.textContent = parts.join(' • ');
+          metaEl.textContent = '★ ' + (repo.stargazers_count || 0);
         }
       });
-      const statRepos = document.getElementById('statRepos');
-      const statStars = document.getElementById('statStars');
-      if (statRepos) statRepos.textContent = repos.length + ' repositories';
-      if (statStars) statStars.textContent = '★ ' + totalStars;
+      const sumEl = document.getElementById('ghSummary');
+      if (sumEl) sumEl.textContent = repos.length + ' repos • ★ ' + totalStars;
     })
     .catch(function () {});
 
-  // Hydrate latest agy_mod version tag on the download button
+  // Show latest agy_mod release tag live
   fetch('https://api.github.com/repos/' + USER + '/agy_mod/releases/latest', {
     cache: 'no-store',
     headers: { Accept: 'application/vnd.github+json' }
@@ -130,8 +148,8 @@
       if (!rel || !rel.tag_name) return;
       const m = rel.tag_name.match(/v([0-9.]+)/);
       const ver = m ? 'v' + m[1] : rel.tag_name;
-      const btn = document.getElementById('rel-agy_mod');
-      if (btn) btn.textContent = (currentLang === 'vi' ? 'Tải ' : 'Download ') + ver;
+      const metaEl = document.getElementById('meta-agy_mod');
+      if (metaEl) metaEl.textContent = ver + ' • ' + (metaEl.textContent.indexOf('★') !== -1 ? metaEl.textContent : 'Latest');
     })
     .catch(function () {});
 })();
