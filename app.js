@@ -73,6 +73,8 @@
   const langBtn = document.getElementById('langToggle');
   const themeBtn = document.getElementById('themeToggle');
   const copyEmailBtn = document.getElementById('copyEmailBtn');
+  const copyDiscordBtn = document.getElementById('copyDiscordBtn');
+  const discordSub = document.getElementById('discordSub');
   const qrModal = document.getElementById('qrModal');
   const qrCloseBtn = document.getElementById('qrCloseBtn');
   const openQrModalBtn = document.getElementById('openQrModalBtn');
@@ -112,6 +114,17 @@
         navigator.clipboard.writeText('hnn.inf.77@gmail.com').then(function () {
           copyEmailBtn.textContent = currentLang === 'vi' ? 'Đã copy! ✓' : 'Copied! ✓';
           setTimeout(function () { copyEmailBtn.textContent = 'hnn.inf.77@gmail.com ❐'; }, 1600);
+        });
+      }
+    });
+  }
+
+  if (copyDiscordBtn && discordSub) {
+    copyDiscordBtn.addEventListener('click', function () {
+      if (navigator.clipboard) {
+        navigator.clipboard.writeText('@ngocnamm_2006').then(function () {
+          discordSub.textContent = currentLang === 'vi' ? 'Đã copy! ✓' : 'Copied! ✓';
+          setTimeout(function () { discordSub.textContent = '@ngocnamm_2006'; }, 1600);
         });
       }
     });

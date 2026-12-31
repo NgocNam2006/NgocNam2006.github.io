@@ -256,6 +256,9 @@ html[data-theme="light"] .topbar {
   border-radius: 14px;
   background: var(--surface-2);
   border: 1px solid var(--border);
+  text-align: left;
+  font: inherit;
+  cursor: pointer;
   transition: transform 0.18s ease, border-color 0.2s ease;
 }
 
